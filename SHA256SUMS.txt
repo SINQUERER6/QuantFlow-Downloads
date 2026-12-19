@@ -1,0 +1,4 @@
+6e2d14a64624bbbcd993543d23482c1e9eafb769acd5806e3d21c32fac388547  QuantFlow-Android-v0.5.0-Guide.html
+fb65a57942e06d63ad9097573d658a2adf2ed627611a8acf0210c71de73db753  QuantFlow-Mobile-v0.5.0.apk
+63a1522e9681310c2d90e495fc7382be1e5deff06e55c374bb6980ddb46cf6b8  QuantFlow-v0.5.0-Windows-x64.zip
+02eff74a6f292991d6186f8af9fc112507cc3f5e5aebb1f65457cdbbb4d03e9a  QuantFlow-Windows-v0.5.0-Guide.html
